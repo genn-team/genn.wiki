@@ -2,7 +2,7 @@
 The GeNN wiki pages are available to everyone to comment, ask questions and post suggestions about GeNN.
 
 To maximise the usefulness of the wiki, please consider the following entry pages in teh first instance:
-* Questions
+* [Questions](https://github.com/genn-team/genn/wiki/Questions)
 * Feature suggestions
 * Comments
 
