@@ -3,7 +3,7 @@
 ### Profiling with nvprof
 
 
-### Using the timing profile function in GeNN
+### 14 Jan 2015: Using the timing profile function in GeNN
 
 This is demonstrated in the MBody1 project. Changes need to be made to both the model definition in MBody1.cc (model.setTiming(TRUE);) and the classol_sim.h header file (#define TIMING) to switch this on.
 
