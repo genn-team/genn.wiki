@@ -29,6 +29,6 @@ if($(addtoinSyn) > 1e-15){\n \
 ### 13 May 2015: What to watch out for when creating a new project
 
 The other day I (TN) was creating a new project to study associative learning in honeybees. I struggled a little to get everything to work properly because I kept making the following mistakes:
-- One should always take care with sizes of data arrays. Most of my errors were generated on the "user side" by using wring sizes when filling input patterns or direct input arrays
+- One should always take care with sizes of data arrays. Most of my errors were generated on the "user side" by using wrong sizes when filling input patterns or direct input arrays
 - When initializing variables like direct input or input patterns for Poisson neurons etc, it is essential to remember to copy them to the GPU memory. CopyStateToDevice() does not cover these variables.
-- Be aware that on some GPUs the numerical behaviour of functions may differ from IEEE standards or naively expected values. I was running into trouble with exp(-10000.0) being returned as nan. 
+- Be aware that on some GPUs the numerical behaviour of functions may differ from IEEE standards or naively expected values. I was running into trouble with exp(-10000.0) being returned as nan instead of the expected 0. 
