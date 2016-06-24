@@ -1,8 +1,10 @@
 In v2.2 we introduced some new ways of doing things for keeping things simple and flexible. We discontinued some methods that could be done using neuron/synapse variables and parameters since the introduction of flexible building blocks in v2.0. I will go through the errors that I have encountered moving my project, by explaining the reason and how to fix them.
 
-Before starting moving your project, please consider visiting the [release notes](TODO: add link here). 
+Before starting moving your project, please consider visiting the [release notes](http://genn-team.github.io/genn/documentation/html/df/ddb/ReleaseNotes.html). 
 
 #Errors encountered after upgrading to GeNN v2.2 and how to fix them
+- First you would notice that some includes won't work. Make sure you include only .h files and "yourmodel_CODE/definitions.h" instead of "yourmodel_CODE/runner.cc".
+
 - If you are using explicit current injection method, you will see an error like the following:
 
 `error: identifier "INPRULE" is undefined`
